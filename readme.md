@@ -49,4 +49,6 @@ networks during perceptual decision making. Journal of Neuroscience.
 - 8D: in folder 'Temporal gating - onset fixed', run mainsim.m
   - left panel: sections G=0.38/0.40/0.42, then plot_curve.m
   - right panel: sections "Phase diagram" and "Visualize"
-- 8E: in folder 'Temporal gating - duration fixed', same structure as 8D=
+- 8E: in folder 'Temporal gating - duration fixed', same structure as 8D.
+
+- Code for Fig 5, Fig 7B, 7E, Fig 8C and the supplementary analyses not listed above is not included; these can be reproduced with the provided model by changing the corresponding parameters described in the paper.
