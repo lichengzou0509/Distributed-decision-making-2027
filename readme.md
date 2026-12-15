@@ -49,16 +49,4 @@ networks during perceptual decision making. Journal of Neuroscience.
 - 8D: in folder 'Temporal gating - onset fixed', run mainsim.m
   - left panel: sections G=0.38/0.40/0.42, then plot_curve.m
   - right panel: sections "Phase diagram" and "Visualize"
-- 8E: in folder 'Temporal gating - duration fixed', same structure as 8D
-
-
-If you've encountered any question, please feel free to contact me via lichengzou0509@gmail.com
-
-Note: 0.4 corrected into 0.1 about FEF
-Note: noise 0.01 rather than 0.0125
-Note: 'method': to the V1 and MT excitatory populations
-Note: average bifurcation onset across association areas when coherence is high (=100%)
-Note: calculation of winning rate -- thre_=maximum-(maximum-winning_rate)/3
-Note: a random-number generator correction in 8D-E phase diagram
-Results 第 709–718 行里 D 和 E 写反了；
-图注里刺激强度写的是 0.1 nA，应为 0.3 nA。
+- 8E: in folder 'Temporal gating - duration fixed', same structure as 8D=
