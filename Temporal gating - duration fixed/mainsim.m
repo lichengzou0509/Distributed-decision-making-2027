@@ -163,7 +163,7 @@ parfor i = 1:length(G_list)
 
         % search upward from the previous threshold (carry-over)
         for dist2 = dis_start:0.01:2
-            rng(938191, 'twister');
+            rng(938191, 'threefry');
             Iext = zeros(3, Nareas);
             Iext(1,1) = mu0;
             Iext(1,8) = mu0;
